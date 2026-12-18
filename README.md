@@ -25,7 +25,7 @@ The design combines departmental VLANs, routed site connectivity, centralized ne
 
 | Area | Implementation |
 |---|---|
-| Organization | Headquarters (HQ — B1), Branch 1, Branch 2 |
+| Organization | Headquarters (HQ), Branch 1 (B1), Branch 2 (B2) |
 | WAN / edge | Routed site-to-site links and simulated ISP |
 | Switching | Catalyst 3560 core and Catalyst 2960 access switches |
 | Segmentation | Department, guest, server and management VLANs |
