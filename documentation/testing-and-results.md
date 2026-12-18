@@ -31,7 +31,5 @@ show ip nat statistics
 On client PCs, use ipconfig, ping and DNS lookup tools available in Packet Tracer. Test the website using the configured NEXUS domain names and test FTP against the file server.
 
 ## Scope and limitations
-- The project verification recorded here is for IPv4.
-- IPv6 was not completed and is not listed as passed.
 - Exact security policy and device-hardening configuration should be checked against the final saved configurations before being represented as tested.
 - Results describe the Packet Tracer simulation, not a production deployment.
