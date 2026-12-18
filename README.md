@@ -1,5 +1,6 @@
-<!-- Project brand -->
-<p align="center"><img src="assets/branding/nexus-logo.png" alt="NEXUS TECHNOLOGIES" width="220"></p>
+<!-- Project banner -->
+<p align="center"><img src="NEXUS%20MAIN.png" alt="NEXUS TECHNOLOGIES — enterprise network overview" width="100%"></p>
+<p align="center"><img src="assets/branding/nexus-logo.png" alt="NEXUS TECHNOLOGIES logo" width="150"></p>
 <h1 align="center">NEXUS TECHNOLOGIES</h1>
 <h3 align="center">Enterprise Network Infrastructure Design &amp; Implementation</h3>
 <p align="center"><strong>Multi-site • Segmented • Dynamically Routed • Centrally Managed</strong></p>
@@ -16,7 +17,7 @@
 
 This repository documents the design, implementation and verification of the **NEXUS TECHNOLOGIES enterprise network**. The simulated organization operates across a Head Office and two branch locations, connected through routed WAN links and an upstream ISP.
 
-The solution combines departmental network segmentation, dynamic routing, centralized infrastructure services and edge address translation. It is built in Cisco Packet Tracer and demonstrates how a structured enterprise network can support communication between teams and locations while keeping essential services centrally available.
+The design combines departmental VLANs, routed site connectivity, centralized network services and address translation at the ISP edge. The network was built and tested in Cisco Packet Tracer.
 
 **The deliverable includes the Packet Tracer project, network design documentation, IPv4 addressing plan, service records and verification results.**
 
@@ -24,7 +25,7 @@ The solution combines departmental network segmentation, dynamic routing, centra
 
 | Area | Implementation |
 |---|---|
-| Organization | Head Office, Branch 1, Branch 2 |
+| Organization | Headquarters (HQ — B1), Branch 1, Branch 2 |
 | WAN / edge | Routed site-to-site links and simulated ISP |
 | Switching | Catalyst 3560 core and Catalyst 2960 access switches |
 | Segmentation | Department, guest, server and management VLANs |
@@ -115,7 +116,7 @@ These results describe the simulated environment. They are not a claim of a prod
 | [documentation/](documentation/) | Project brief, topology, addressing, VLANs, routing, services, security and tests |
 | [configurations/](configurations/) | Location for sanitized router and switch configurations |
 | [diagrams/](diagrams/) | Network diagrams and implementation screenshots |
-| [assets/branding/](assets/branding/) | NEXUS project identity asset |
+| [assets/branding/](assets/branding/) | NEXUS project identity assets |
 
 ### Technical documentation
 
@@ -138,7 +139,7 @@ These results describe the simulated environment. They are not a claim of a prod
 
 ## Scope and engineering notes
 
-- The documented and verified implementation is **IPv4-focused**. IPv6 was not completed and is not represented as a working project feature.
+- The project documentation focuses on the features implemented and tested in the Packet Tracer simulation.
 - Security documentation distinguishes confirmed design elements from controls that still require configuration evidence.
 - Device configuration exports should be sanitized before publication. **Never commit passwords, shared secrets, private keys or live credentials.**
 - The Packet Tracer simulation is an educational / portfolio implementation, not a substitute for production testing, change control or a formal security assessment.
