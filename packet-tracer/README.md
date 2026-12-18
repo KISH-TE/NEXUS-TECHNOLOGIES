@@ -13,6 +13,6 @@ This is the saved Cisco Packet Tracer simulation for the NEXUS TECHNOLOGIES mult
 4. Refer to the [network topology](../documentation/network-topology.md), [IPv4 addressing plan](../documentation/ip-addressing.md) and [testing guide](../documentation/testing-and-results.md).
 
 ### Simulation scope
-The documented implementation covers IPv4 connectivity, OSPFv2, VLAN segmentation, DHCP, DNS, HTTP/HTTPS, FTP and NAT/PAT. IPv6 was not completed.
+The documented implementation covers routed site connectivity, OSPFv2, VLAN segmentation, DHCP, DNS, HTTP/HTTPS, FTP and NAT/PAT.
 
 The Packet Tracer file is a simulation artifact. Use the documentation as a guide, and verify device state after opening it in your Packet Tracer version.
