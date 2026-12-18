@@ -30,6 +30,3 @@ Both servers use 10.10.0.225 as their default gateway and 10.10.0.226 as DNS ser
 
 ## Technologies
 Cisco Packet Tracer, VLANs, 802.1Q trunking, IPv4 subnetting, inter-VLAN routing, OSPFv2, DHCP, DNS, HTTP, HTTPS, FTP and NAT/PAT.
-
-## Scope
-The completed and tested implementation is IPv4-focused. IPv6 was not completed and is outside the verified scope.
